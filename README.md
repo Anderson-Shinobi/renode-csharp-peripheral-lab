@@ -48,3 +48,20 @@ platforms/
 
 tests/
   shinobi_control.robot
+
+```
+
+## Validation Evidence
+
+### Renode MMIO Functional Validation
+
+![Renode MMIO Validation](docs/images/renode-mmio-validation.png)
+
+The peripheral is instantiated on the SystemBus and its memory-mapped
+register behavior is validated directly through Renode.
+
+### Automated Validation
+
+![Renode Automated Test](docs/images/renode-automated-test-pass.png)
+
+Automated MMIO validation executed with Robot Framework and `renode-test`.
