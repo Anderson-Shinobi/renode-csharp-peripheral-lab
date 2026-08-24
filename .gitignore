@@ -1,14 +1,10 @@
 .venv-renode/
-
 logs/
 snapshots/
-
 log.html
 report.html
 robot_output.xml
-
 bin/
 obj/
-
 *.save
 *.log
