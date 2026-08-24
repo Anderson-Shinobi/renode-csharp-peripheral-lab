@@ -1,0 +1,1 @@
+shinobiControl: Antmicro.Renode.Peripherals.ShinobiControlPeripheral @ sysbus 0x40000000
